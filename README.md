@@ -1,4 +1,4 @@
-# Hei, jeg er Erik Andersen👋
+# Hei, jeg er Erik 👋
 
 **IT-elev fra Norge · på vei mot DevSecOps**
 
@@ -13,9 +13,9 @@ Målet mitt er at ny kode skal komme raskt og trygt ut i produksjon: **automatis
 
 En komplett driftsplattform i skyen (Oracle Cloud, Ubuntu) – fra tom server til overvåket produksjon:
 
-- **[ansible-oracle](https://github.com/BRUKERNAVN/ansible-oracle)** – bygger og sikrer serveren fra null med én kommando
-- **[docker-web-cicd](https://github.com/BRUKERNAVN/docker-web-cicd)** – CI/CD med sikker deploy, automatisk rollback og overvåking
-- **[oppetidsvakt](https://github.com/BRUKERNAVN/oppetidsvakt)** – varsler meg på mobil og e-post når noe går ned
+- **[ansible-oracle](https://github.com/Eriksomethingsomething/ansible-oracle)** – bygger og sikrer serveren fra null med én kommando
+- **[docker-web-cicd](https://github.com/Eriksomethingsomething/docker-web-cicd)** – CI/CD med sikker deploy, automatisk rollback og overvåking
+- **[oppetidsvakt](https://github.com/Eriksomethingsomething/oppetidsvakt)** – varsler meg på mobil og e-post når noe går ned
 
 **Sikkerhet i alle lag:** bare port 22 åpen · kun SSH-nøkler · hemmeligheter i Vault og Secrets · minste rettighet · automatiske sikkerhetsoppdateringer
 
