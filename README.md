@@ -27,4 +27,4 @@ En komplett driftsplattform i skyen (Oracle Cloud, Ubuntu) – fra tom server ti
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/erik-a-aaa13a454) · 📍 Norge
+📫 [LinkedIn](https://www.linkedin.com/in/erikandersen-it) · 📍 Norge
