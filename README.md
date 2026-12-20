@@ -5,7 +5,7 @@
 Jeg liker å jobbe med infrastrukturen bak IT-systemer – det usynlige som får alt til å fungere.
 Målet mitt er at ny kode skal komme raskt og trygt ut i produksjon: **automatisert, overvåket og sikret.**
 
-🔎 Ser etter **læreplass innen drift / DevOps**
+🔎 Ser etter **læreplass innen IT-drift** – med mål om å bli **DevSecOps-ingeniør**
 
 ---
 
@@ -27,4 +27,4 @@ En komplett driftsplattform i skyen (Oracle Cloud, Ubuntu) – fra tom server ti
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/DITT-NAVN) · 📍 Norge
+📫 [LinkedIn](https://www.linkedin.com/in/erik-a-aaa13a454) · 📍 Norge
