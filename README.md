@@ -1,4 +1,4 @@
-# Hei, jeg er Erik 👋
+# Hei, jeg er Erik Andersen 👋
 
 **IT-elev fra Norge · på vei mot DevSecOps**
 
