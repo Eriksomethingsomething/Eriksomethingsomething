@@ -13,7 +13,7 @@ Målet mitt er at ny kode skal komme raskt og trygt ut i produksjon: **automatis
 
 En komplett driftsplattform i skyen (Oracle Cloud, Ubuntu) – fra tom server til overvåket produksjon:
 
-- **[ansible-oracle](https://github.com/Eriksomethingsomething/ansible-oracle)** – bygger og sikrer serveren fra null med én kommando
+- **[ansible-oracle](https://github.com/Eriksomethingsomething/ansible-oracle)** – bygger og sikrer serveren fra null med én kommando, testet på en tom server som Terraform lager og sletter
 - **[docker-web-cicd](https://github.com/Eriksomethingsomething/docker-web-cicd)** – CI/CD med sikker deploy, automatisk rollback og overvåking
 - **[oppetidsvakt](https://github.com/Eriksomethingsomething/oppetidsvakt)** – varsler meg på mobil og e-post når noe går ned
 
