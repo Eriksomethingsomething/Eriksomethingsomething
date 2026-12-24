@@ -2,29 +2,22 @@
 
 **IT-elev fra Norge · på vei mot DevSecOps**
 
-Jeg liker å jobbe med infrastrukturen bak IT-systemer – det usynlige som får alt til å fungere.
-Målet mitt er at ny kode skal komme raskt og trygt ut i produksjon: **automatisert, overvåket og sikret.**
+Jeg bygger servere med kode, og legger sikkerhet inn i hvert ledd.
 
-🔎 Ser etter **læreplass innen IT-drift** – med mål om å bli **DevSecOps-ingeniør**
-
----
+🔎 Ser etter **læreplass innen IT-drift**
 
 ### 🛡️ Hva jeg har bygget
 
-En komplett driftsplattform i skyen (Oracle Cloud, Ubuntu) – fra tom server til overvåket produksjon:
+Tre prosjekter som sammen drifter en nettside i Oracle Cloud:
 
-- **[ansible-oracle](https://github.com/Eriksomethingsomething/ansible-oracle)** – bygger og sikrer serveren fra null med én kommando, testet på en tom server som Terraform lager og sletter
-- **[docker-web-cicd](https://github.com/Eriksomethingsomething/docker-web-cicd)** – CI/CD med sikker deploy, automatisk rollback og overvåking
-- **[oppetidsvakt](https://github.com/Eriksomethingsomething/oppetidsvakt)** – varsler meg på mobil og e-post når noe går ned
+- **[ansible-oracle](https://github.com/Eriksomethingsomething/ansible-oracle)** – setter opp og sikrer serveren med én kommando
+- **[docker-web-cicd](https://github.com/Eriksomethingsomething/docker-web-cicd)** – tester, skanner og deployer nettsiden automatisk, med rollback
+- **[oppetidsvakt](https://github.com/Eriksomethingsomething/oppetidsvakt)** – varsler meg på mobil og e-post når nettsiden går ned
 
-**Sikkerhet i alle lag:** bare port 22 åpen · kun SSH-nøkler · hemmeligheter i Vault og Secrets · minste rettighet · automatiske sikkerhetsoppdateringer
-
----
+**Fra DevOps til DevSecOps:** Gitleaks leter etter hemmeligheter, og Trivy leter etter sårbarheter og usikkert oppsett. Finner de noe alvorlig, stopper pipelinen før deploy.
 
 ### 🧰 Verktøy
 
-`Linux` `Docker` `GitHub Actions` `Ansible` `Terraform` `Prometheus` `Grafana` `Nginx` `Bash` `Python`
+`Linux` `Docker` `GitHub Actions` `Ansible` `Terraform` `Gitleaks` `Trivy` `Prometheus` `Grafana` `Nginx` `Bash` `Python`
 
----
-
-📫 [LinkedIn](https://www.linkedin.com/in/erikandersen-it) · 📍 Norge
+📫 [LinkedIn](https://www.linkedin.com/in/erikandersen-it)
