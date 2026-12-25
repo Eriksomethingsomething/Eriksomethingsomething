@@ -1,22 +1,22 @@
-# Hei, jeg er Erik Andersen 👋
+# Hi, I'm Erik Andersen 👋
 
-**IT-elev fra Norge · på vei mot DevSecOps**
+**IT student from Norway · on my way to DevSecOps**
 
-Jeg bygger servere med kode, og legger sikkerhet inn i hvert ledd.
+I build servers with code and add security at every step.
 
-🔎 Ser etter **læreplass innen IT-drift**
+🔎 Looking for an **apprenticeship in IT operations** (læreplass i IT-drift)
 
-### 🛡️ Hva jeg har bygget
+### 🛡️ What I've built
 
-Tre prosjekter som sammen drifter en nettside i Oracle Cloud:
+Three projects that work together to run a website on Oracle Cloud:
 
-- **[ansible-oracle](https://github.com/Eriksomethingsomething/ansible-oracle)** – setter opp og sikrer serveren med én kommando
-- **[docker-web-cicd](https://github.com/Eriksomethingsomething/docker-web-cicd)** – tester, skanner og deployer nettsiden automatisk, med rollback
-- **[oppetidsvakt](https://github.com/Eriksomethingsomething/oppetidsvakt)** – varsler meg på mobil og e-post når nettsiden går ned
+- **[ansible-oracle](https://github.com/Eriksomethingsomething/ansible-oracle)** – sets up and secures the server with a single command
+- **[docker-web-cicd](https://github.com/Eriksomethingsomething/docker-web-cicd)** – tests, scans and deploys the website automatically, with rollback
+- **[oppetidsvakt](https://github.com/Eriksomethingsomething/oppetidsvakt)** ("uptime guard") – alerts me by phone and email when the website goes down
 
-**Fra DevOps til DevSecOps:** Gitleaks leter etter hemmeligheter, og Trivy leter etter sårbarheter og usikkert oppsett. Finner de noe alvorlig, stopper pipelinen før deploy.
+**From DevOps to DevSecOps:** Gitleaks looks for leaked secrets, and Trivy looks for vulnerabilities and insecure configuration. If they find something serious, the pipeline stops before deploy.
 
-### 🧰 Verktøy
+### 🧰 Tools
 
 `Linux` `Docker` `GitHub Actions` `Ansible` `Terraform` `Gitleaks` `Trivy` `Prometheus` `Grafana` `Nginx` `Bash` `Python`
 
